@@ -1,0 +1,6 @@
+{
+  "name": "KU TIVA",
+  "description": "KU TIVA — Agência multidisciplinar moçambicana de inovação, tecnologia, engenharia, agricultura, meio ambiente, ciência e consultoria. Ideias que se encontram. Competências que se unem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
